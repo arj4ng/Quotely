@@ -19,6 +19,11 @@
 
 import Foundation
 
+// MARK: ╔═══[ TASK 1.3 / #405 Model erstellen ]══════════════╗
+// MARK: ║ JSON Struktur für Quotes als Swift Modell abbilden ║
+// MARK: ╚════════════════════════════════════════════════════╝
+
+// Modell für einen einzelnen Quote Datensatz aus der API mit Codable
 struct Quote: Codable {
     let id: String
     let text: String
