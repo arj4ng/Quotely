@@ -26,8 +26,8 @@ import SwiftUI
 struct QuoteView: View {
 
     // Dummy Daten, bis die echten API Daten geladen werden
-    private let quoteText = "Every moment is a fresh beginning."
-    private let quoteAuthor = "Oscar Wilde"
+    private let quoteText = "You either die a hero or live long enough to see yourself become the villain"
+    private let quoteAuthor = "Harvey Dent, The Dark Knight"
 
     var body: some View {
         // Hintergrund mit zentrierter Quote Card
