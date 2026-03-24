@@ -8,6 +8,8 @@
 
 /* Begin PBXFileReference section */
 		4EBFFE622CC243B400474B90 /* Quotely.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Quotely.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A1C9E1D3A2B4C5D6E7F8101 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		7A1C9E1D3A2B4C5D6E7F8102 /* Secrets.default.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.default.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -46,6 +48,7 @@
 			isa = PBXGroup;
 			children = (
 				12A929402D96ACFE000BB331 /* Quotely */,
+				7A1C9E1D3A2B4C5D6E7F8103 /* Config */,
 				4EBFFE632CC243B400474B90 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +59,15 @@
 				4EBFFE622CC243B400474B90 /* Quotely.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		7A1C9E1D3A2B4C5D6E7F8103 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				7A1C9E1D3A2B4C5D6E7F8101 /* App.xcconfig */,
+				7A1C9E1D3A2B4C5D6E7F8102 /* Secrets.default.xcconfig */,
+			);
+			path = Config;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -261,6 +273,7 @@
 		};
 		4EBFFE712CC243B500474B90 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A1C9E1D3A2B4C5D6E7F8101 /* App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -295,6 +308,7 @@
 		};
 		4EBFFE722CC243B500474B90 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A1C9E1D3A2B4C5D6E7F8101 /* App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;

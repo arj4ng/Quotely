@@ -1,4 +1,4 @@
-// Quotely/ Quotely/ QuotelyApp.swift
+// Quotely/ Core/ Models/ AppLanguageFilter.swift
 // Quotely
 //
 // Created by Arjang Khademi on 09.03.2026
@@ -13,39 +13,26 @@
   ╚═════════════════════════════════════════ [ DEV TAG ] ══╝
 */
 
-// MARK: ╔══ [ Quotely ] ═══╗
-// MARK: ║ QuotelyApp.swift ║
-// MARK: ╚══════════════════╝
+// MARK: ╔══ [ Quotely ] ═══════════════╗
+// MARK: ║ AppLanguageFilter.swift      ║
+// MARK: ╚══════════════════════════════╝
 
-import SwiftUI
+import Foundation
 
-// MARK: ╔═══[ TASK 1.6 / #408 Tab für Inspirationen hinzufügen ]═══════╗
-// MARK: ║ QuoteView CategoryView und InspirationView in TabView zeigen ║
-// MARK: ╚══════════════════════════════════════════════════════════════╝
+// MARK: ╔═══[ Syntax Quote Spracheinstellung ]════╗
+// MARK: ║   Gemeinsames Modell für Sprachfilter   ║
+// MARK: ╚═════════════════════════════════════════╝
 
-@main
-struct QuotelyApp: App {
-    
-    var body: some Scene {
-        WindowGroup {
-            // TabView mit drei Bereichen für Quote Kategorien und Inspiration
-            TabView {
-                QuoteView()
-                    .tabItem {
-                        Label("Quote", systemImage: "quote.bubble")
-                    }
+enum AppLanguageFilter: String, CaseIterable, Identifiable {
+    case all = "ALL"
+    case en = "EN"
+    case de = "DE"
 
-                CategoryView()
-                    .tabItem {
-                        Label("Categories", systemImage: "square.grid.2x2")
-                    }
+    var id: String { rawValue }
 
-                InspirationView()
-                    .tabItem {
-                        Label("Inspiration", systemImage: "photo.on.rectangle")
-                    }
-            }
-        }
+    var title: String { rawValue }
+
+    var apiValue: String? {
+        self == .all ? nil : rawValue
     }
-
 }

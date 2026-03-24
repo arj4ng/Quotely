@@ -1,4 +1,4 @@
-// Quotely/ Quotely/ Quote.swift
+// Quotely/ App/ AppConfig.swift
 // Quotely
 //
 // Created by Arjang Khademi on 09.03.2026
@@ -13,21 +13,25 @@
   ╚═════════════════════════════════════════ [ DEV TAG ] ══╝
 */
 
-// MARK: ╔══ [ Quotely ] ════╗
-// MARK: ║    Quote.swift    ║
-// MARK: ╚═══════════════════╝
+// MARK: ╔══ [ Quotely ] ═════╗
+// MARK: ║  AppConfig.swift   ║
+// MARK: ╚════════════════════╝
 
 import Foundation
 
-// MARK: ╔═══[ TASK 1.3 / #405 Model erstellen ]══════════════╗
-// MARK: ║ JSON Struktur für Quotes als Swift Modell abbilden ║
-// MARK: ╚════════════════════════════════════════════════════╝
+// MARK: ╔═══[ Konfiguration ]═══════╗
+// MARK: ║ für externe API Schlüssel ║
+// MARK: ╚═══════════════════════════╝
 
-// Modell für einen einzelnen Quote Datensatz aus der API mit Codable
-struct Quote: Codable {
-    let id: String
-    let text: String
-    let author: String
-    let category: String
-    let language: String
+enum AppConfig {
+
+    // Liest den Unsplash Access Key aus der gebauten Info plist
+    static var unsplashAccessKey: String {
+        guard let value = Bundle.main.object(forInfoDictionaryKey: "UNSPLASH_ACCESS_KEY") as? String,
+              !value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+              !value.contains("YOUR_UNSPLASH") else {
+            return ""
+        }
+        return value
+    }
 }

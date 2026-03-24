@@ -7,5 +7,11 @@
 		<key>NSAllowsArbitraryLoads</key>
 		<true/>
 	</dict>
+	<key>UNSPLASH_APPLICATION_ID</key>
+	<string>$(UNSPLASH_APPLICATION_ID)</string>
+	<key>UNSPLASH_ACCESS_KEY</key>
+	<string>$(UNSPLASH_ACCESS_KEY)</string>
+	<key>UNSPLASH_SECRET_KEY</key>
+	<string>$(UNSPLASH_SECRET_KEY)</string>
 </dict>
 </plist>
